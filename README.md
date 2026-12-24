@@ -6,6 +6,7 @@ A review of the latest blog posts about Microsoft Fabric
 - [2025 Q4 notes](./2025-Q4.md)
 - [2026 H1 notes](./2026-H1.md)
 - [2026 H2 notes](./2026-H2.md)
+- [2027 H1 notes](./2027-H1.md)
 
 Main sources:
 
